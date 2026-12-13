@@ -1,0 +1,11 @@
+{
+  "title": "GILDED GRID TACTICS",
+  "width": 1024,
+  "height": 640,
+  "shots": [
+    { "name": "cover", "url": "game/index.html?shot=cover" },
+    { "name": "play", "url": "game/index.html?shot=play" },
+    { "name": "victory", "url": "game/index.html?shot=victory" },
+    { "name": "defeat", "url": "game/index.html?shot=defeat" }
+  ]
+}
