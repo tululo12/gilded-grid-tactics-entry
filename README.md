@@ -1,8 +1,8 @@
 # GILDED GRID TACTICS
 
-![make.fun](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)
-![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/tululo12/gilded-grid-tactics-entry/rank.svg)
-![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/tululo12/gilded-grid-tactics-entry/reward.svg)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/tululo12/gilded-grid-tactics-entry/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/tululo12/gilded-grid-tactics-entry/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 A bright turn-based tactics game on a living 8x6 grid. Command golden
 knights, archers, a mage and a healer against violet goblins across
